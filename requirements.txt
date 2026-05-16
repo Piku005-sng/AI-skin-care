@@ -1,0 +1,17 @@
+langchain
+langchain-community
+langchain-huggingface
+langchain-core
+langchain-classic
+faiss-cpu
+transformers
+torch
+torchvision
+pillow
+pypdf
+sentence-transformers
+python-dotenv
+streamlit
+duckduckgo-search
+langchain-community
+ddgs
